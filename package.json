@@ -1,0 +1,1 @@
+{"name":"pathforge","version":"1.0.0","description":"AI-powered career development platform","scripts":{"start":"node server.js"},"engines":{"node":">=18"}}
