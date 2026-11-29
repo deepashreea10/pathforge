@@ -2,13 +2,38 @@
 
 > Built for the UnsaidTalks **AI-Powered Career Development Platform** hackathon.
 
+| Resource | Link |
+|---|---|
 | **Live demo** | https://pathforge-drl7.vercel.app/ |
 | **Demo video (Google Drive, "Anyone with the link")** | <PASTE GOOGLE DRIVE LINK HERE> |
 
 ## 1. Project Overview & Problem Solved
-Many students don't know which tech career to pursue, which skills they lack, or whether they are making real progress. They rely on generic roadmaps and scattered resources.
 
-**PathForge** is an AI career companion that takes a student from career confusion to a structured, personalised journey: it learns the student's background and goals, finds suitable career paths, measures skill gaps, builds a time-boxed roadmap that adapts as they learn, suggests portfolio projects, tracks progress and prepares them for interviews.
+### The problem
+The tech industry changes fast, and students and fresh graduates struggle to answer three basic questions:
+- **Which career path suits me?** There are many roles, and most advice is generic.
+- **What skills am I missing?** Students rarely know how their current skills compare with what a role needs.
+- **What should I do next, and am I improving?** They rely on scattered tutorials and one-size-fits-all roadmaps, so they spend months learning without direction or a way to measure progress.
+
+### Our solution
+**PathForge** is an AI career companion that turns this confusion into a clear, personal, trackable plan. It learns the student's education, experience, interests, skills and available time, then guides them step by step:
+
+1. **Discover**: it ranks tech careers by how well they fit the student's interests and skills, and explains why.
+2. **Assess**: the student rates their current level in every skill the chosen role needs.
+3. **Find gaps**: PathForge shows strengths and the biggest gaps, with the hours needed to close each one.
+4. **Plan**: it builds a week-by-week roadmap that fits the student's weekly hours and target timeline, and warns if the goal is unrealistic.
+5. **Build**: it recommends portfolio projects matched to the student's level.
+6. **Track and adapt**: finishing topics raises skill levels and job-readiness, and the roadmap can be re-planned from the student's current skills.
+7. **Prepare**: an interview checklist and an AI mock interviewer get the student ready for opportunities.
+
+### What makes it different
+- **Personal, not generic:** every recommendation and every AI prompt uses the student's own profile, skill levels, timeline and progress.
+- **Adaptive:** the plan evolves as the student learns, instead of being a static PDF roadmap.
+- **Realistic:** the roadmap checks the plan against the hours the student actually has.
+- **Reliable:** the core engine (matching, gaps, scheduling, tracking) is deterministic and works without AI. AI adds personalisation, explanation and coaching on top, so the product never breaks if an AI service is unavailable.
+
+### Outcome
+A student moves from "I don't know where to start" to knowing the career they are aiming for, where they stand today, what to learn each week, which projects to build, and how close they are to being industry-ready.
 
 ## 2. Key Features
 - **Onboarding profile**: education, experience level, interests, existing skills, weekly hours and target weeks.
