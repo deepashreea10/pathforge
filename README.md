@@ -2,8 +2,6 @@
 
 > Built for the UnsaidTalks **AI-Powered Career Development Platform** hackathon.
 
-| | |
-|---|---|
 | **Live demo** | https://pathforge-drl7.vercel.app/ |
 | **Demo video (Google Drive, "Anyone with the link")** | <PASTE GOOGLE DRIVE LINK HERE> |
 
