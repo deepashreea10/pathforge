@@ -1,1 +1,2 @@
-module.exports=(req,res)=>res.status(200).json({ai:!!process.env.ANTHROPIC_API_KEY});
+const {provider}=require('./_llm');
+module.exports=(req,res)=>res.status(200).json({ai:!!provider(),provider:provider()});
