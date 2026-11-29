@@ -5,7 +5,7 @@
 | Resource | Link |
 |---|---|
 | **Live demo** | https://pathforge-drl7.vercel.app/ |
-| **Demo video (Google Drive, "Anyone with the link")** | <PASTE GOOGLE DRIVE LINK HERE> |
+| **Demo video** | https://drive.google.com/file/d/1Gy6BLw1f_PmBuNxVxvpqf09-BWvBgKSt/view?usp=sharing |
 
 ## 1. Project Overview & Problem Solved
 
